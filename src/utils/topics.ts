@@ -68,6 +68,7 @@ export const topics = [
       'cancellation-does-not-kill-running-threads',
       'virtual-threads-in-kotlin',
       'cloudflare-dns-cache-memory-optimization',
+      'bound-validation-issues-at-producer',
     ],
   },
   {
