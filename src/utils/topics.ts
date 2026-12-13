@@ -105,6 +105,7 @@ export const topics = [
       'multipart-file-and-body-limits',
       'rfc3339nano-sort-and-cursor',
       's3-list-lookahead-pagination',
+      'calendar-absence-closed-or-unknown',
     ],
   },
   {
