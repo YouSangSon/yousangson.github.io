@@ -66,7 +66,7 @@ lsof +D 대상 >/dev/null; echo $?
 
 ```text
 $ PATH=/usr/bin:/bin
-$ out=$(lsof +D "$D/e" 2>/dev/null); [ -z "$out" ] && rm -rf -- "$D/e"
+$ out=$(lsof +D "$D/e" 2>/dev/null); [ -n "$out" ] || rm -rf -- "$D/e"
 naive: e deleted (process still had cwd there)
 ```
 
@@ -88,7 +88,7 @@ lsof: WARNING: can't opendir(<tmp>/f/sub): Permission denied
 A=$1
 command -v lsof >/dev/null 2>&1 || { echo "abort: lsof 없음"; exit 2; }
 out=$(lsof +D "$A" 2>&1)   # 경고도 함께 받는다: 확인이 실패하면 비어 보이지 않게
-[ -z "$out" ] || { echo "abort:"; echo "$out" | head -3; exit 1; }
+[ -n "$out" ] && { echo "abort:"; echo "$out" | head -3; exit 1; }
 rm -rf -- "$A" && echo "deleted $A"
 ```
 
