@@ -108,6 +108,7 @@ export const topics = [
       'null-array-initialization-api-consistency',
       'frontend-async-result-scope-and-generation',
       'node-http-handler-exception-crash',
+      'concurrency-limit-after-authentication',
     ],
   },
   {
