@@ -102,11 +102,12 @@ export const topics = [
   {
     slug: 'web-frontend',
     startWith: 'null-array-initialization-api-consistency',
-    title: '웹·프론트엔드',
-    description: '비동기 응답을 현재 화면에 적용하는 조건과 API 표현을 다루는 글.',
+    title: '웹·HTTP',
+    description: 'HTTP 요청을 받는 서버의 입력 경계와 비동기 응답을 화면에 적용하는 조건을 다루는 글.',
     posts: [
       'null-array-initialization-api-consistency',
       'frontend-async-result-scope-and-generation',
+      'node-http-handler-exception-crash',
     ],
   },
   {
