@@ -144,6 +144,7 @@ export const topics = [
       'ubuntu-latest-playwright-install-failure',
       'pre-delete-check-semicolon',
       'python-pid1-lost-sigterm',
+      'otel-noop-tracer-drops-traceparent',
     ],
   },
 ]
