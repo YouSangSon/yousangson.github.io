@@ -88,6 +88,7 @@ export const topics = [
       'redis-lock-queue-race-condition-fix',
       'kafka-poison-partition-and-commit-frontier',
       'timeout-unknown-outcome-and-idempotency',
+      'count-retry-attempts-at-start',
     ],
   },
   {
