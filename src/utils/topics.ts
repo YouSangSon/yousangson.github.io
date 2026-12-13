@@ -45,6 +45,7 @@ export const topics = [
       'gliclass-joint-label-classification',
       'hnsw-hierarchical-navigable-small-world',
       'semisolates-try-effect-control',
+      'coding-agent-harness-component-study',
     ],
   },
   {
