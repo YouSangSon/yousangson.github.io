@@ -44,6 +44,7 @@ export const topics = [
       'gliner-label-conditioned-entity-extraction',
       'gliclass-joint-label-classification',
       'hnsw-hierarchical-navigable-small-world',
+      'semisolates-try-effect-control',
     ],
   },
   {
