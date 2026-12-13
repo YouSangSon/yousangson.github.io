@@ -109,6 +109,7 @@ export const topics = [
       'rfc3339nano-sort-and-cursor',
       's3-list-lookahead-pagination',
       'calendar-absence-closed-or-unknown',
+      'batch-fallback-map-bool-differential-test',
     ],
   },
   {
