@@ -142,6 +142,7 @@ export const topics = [
       'audit-log-hash-chain-limits',
       'force-push-what-github-keeps',
       'ubuntu-latest-playwright-install-failure',
+      'pre-delete-check-semicolon',
     ],
   },
 ]
