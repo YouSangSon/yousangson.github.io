@@ -55,6 +55,7 @@ export const topics = [
       'vector-db-document-cleanup-strategy',
       'immutable-versions-through-rag-pipeline',
       'parser-cancellation-resource-ownership',
+      'multitenant-vector-filter-recall',
     ],
   },
   {
