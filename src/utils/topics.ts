@@ -137,6 +137,7 @@ export const topics = [
       'git-worktree-runtime-inputs',
       'go-binary-sbom-artifact-identity',
       'macos-signed-binary-inplace-overwrite',
+      'audit-log-hash-chain-limits',
     ],
   },
 ]
