@@ -12,6 +12,7 @@ export const topics = [
       'omni-folio-ledger-and-research-boundary',
       'mimir-data-source-lifecycle',
       'nebula-app-runtime-data-lifetimes',
+      'line-start-index-binary-search',
     ],
   },
   {
