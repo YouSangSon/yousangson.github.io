@@ -43,6 +43,7 @@ export const topics = [
       'bert-bidirectional-pretraining',
       'gliner-label-conditioned-entity-extraction',
       'gliclass-joint-label-classification',
+      'hnsw-hierarchical-navigable-small-world',
     ],
   },
   {
