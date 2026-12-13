@@ -141,6 +141,7 @@ export const topics = [
       'macos-signed-binary-inplace-overwrite',
       'audit-log-hash-chain-limits',
       'force-push-what-github-keeps',
+      'ubuntu-latest-playwright-install-failure',
     ],
   },
 ]
