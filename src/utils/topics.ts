@@ -139,6 +139,7 @@ export const topics = [
       'go-binary-sbom-artifact-identity',
       'macos-signed-binary-inplace-overwrite',
       'audit-log-hash-chain-limits',
+      'force-push-what-github-keeps',
     ],
   },
 ]
