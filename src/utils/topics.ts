@@ -125,6 +125,7 @@ export const topics = [
       'database-index-preparation-and-startup',
       'git-worktree-runtime-inputs',
       'go-binary-sbom-artifact-identity',
+      'macos-signed-binary-inplace-overwrite',
     ],
   },
 ]
