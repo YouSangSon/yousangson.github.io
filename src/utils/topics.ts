@@ -14,6 +14,7 @@ export const topics = [
       'nebula-app-runtime-data-lifetimes',
       'line-start-index-binary-search',
       'agent-benchmark-forgeable-results',
+      'tauri-cmd-q-skips-close-handler',
     ],
   },
   {
