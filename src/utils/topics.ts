@@ -46,6 +46,7 @@ export const topics = [
       'hnsw-hierarchical-navigable-small-world',
       'semisolates-try-effect-control',
       'coding-agent-harness-component-study',
+      'ai-generated-language-processing-cost',
     ],
   },
   {
