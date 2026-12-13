@@ -143,6 +143,7 @@ export const topics = [
       'force-push-what-github-keeps',
       'ubuntu-latest-playwright-install-failure',
       'pre-delete-check-semicolon',
+      'python-pid1-lost-sigterm',
     ],
   },
 ]
