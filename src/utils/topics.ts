@@ -13,6 +13,7 @@ export const topics = [
       'mimir-data-source-lifecycle',
       'nebula-app-runtime-data-lifetimes',
       'line-start-index-binary-search',
+      'agent-benchmark-forgeable-results',
     ],
   },
   {
