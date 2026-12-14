@@ -63,9 +63,10 @@ try {
     assert(await page.locator('.pagefind-ui__result').count() > 0, `missing body/title/author search: ${term}`)
     observations.push({ query: term, results: await page.locator('.pagefind-ui__result-title').allTextContents() })
   }
-  // Pagefind can fall back to a query prefix; this prefix is absent from the corpus.
-  await input.fill('zzzzzzzzzzzzzzzz')
-  await waitSearch('zzzzzzzzzzzzzzzz')
+  // Pagefind falls back to the longest indexed word that prefixes the query, so 'zzzz' matches a lone `z` in code.
+  // Index words keep only letters, digits and emoji; ∅ (a math symbol the query keeps) can never match any page.
+  await input.fill('∅∅∅')
+  await waitSearch('∅∅∅')
   assert.equal(await page.locator('.pagefind-ui__result').count(), 0, 'no-result query showed stale results')
 
   for (const theme of ['light', 'dark']) {
