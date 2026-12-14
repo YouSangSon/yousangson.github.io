@@ -155,6 +155,7 @@ export const topics = [
       'python-pid1-lost-sigterm',
       'otel-noop-tracer-drops-traceparent',
       'lockfile-patch-stale-contract-golden',
+      'shared-engine-label-cleanup-scope',
     ],
   },
 ]
