@@ -156,6 +156,7 @@ export const topics = [
       'otel-noop-tracer-drops-traceparent',
       'lockfile-patch-stale-contract-golden',
       'shared-engine-label-cleanup-scope',
+      'egress-rule-drift-reconcile-loop',
     ],
   },
 ]
