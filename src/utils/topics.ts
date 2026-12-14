@@ -124,6 +124,7 @@ export const topics = [
       'node-http-handler-exception-crash',
       'concurrency-limit-after-authentication',
       'token-bucket-cleanup-when-full',
+      'nested-array-text-quadratic-copy',
     ],
   },
   {
