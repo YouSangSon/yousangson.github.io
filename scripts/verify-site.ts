@@ -118,6 +118,7 @@ async function checkUrlsAndReferences() {
     check(Boolean(content), `${post}: missing article body`)
     check(!content?.childNodes.some(node => node.nodeType === 3 && node.textContent.trim()), `${post}: prose escaped its paragraph; check Markdown extensions`)
     check(!content?.querySelectorAll('p').some(node => node.childNodes.length === 0), `${post}: empty paragraph in article body`)
+    check(!content?.querySelector('del'), `${post}: strikethrough in article body; ranges like 30~45% must not render as <del>`)
     check(content?.hasAttribute('data-pagefind-body'), `${post}: search scope must be the article body`)
     check(!content?.querySelector('.related-posts, #post-date, #toc-container'), `${post}: display metadata entered the search body`)
     check(!root?.querySelector('main')?.text.includes('읽는 데'), `${post}: reading time returned`)

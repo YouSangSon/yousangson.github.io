@@ -6,6 +6,7 @@ import rehypeKatex from 'rehype-katex'
 import rehypeMermaid from 'rehype-mermaid'
 import rehypeSlug from 'rehype-slug'
 import remarkDirective from 'remark-directive'
+import remarkGfm from 'remark-gfm'
 import remarkMath from 'remark-math'
 import UnoCSS from 'unocss/astro'
 import { base, defaultLocale, themeConfig } from './src/config'
@@ -56,7 +57,10 @@ export default defineConfig({
     }),
   ],
   markdown: {
+    // Astro's built-in GFM takes no options; re-add it so a lone ~ in ranges like 30~45% is not strikethrough.
+    gfm: false,
     remarkPlugins: [
+      [remarkGfm, { singleTilde: false }],
       remarkDirective,
       remarkLiteralTextDirectives,
       remarkMath,
