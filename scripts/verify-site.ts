@@ -121,7 +121,10 @@ async function checkUrlsAndReferences() {
     check(!content?.querySelector('del'), `${post}: strikethrough in article body; ranges like 30~45% must not render as <del>`)
     check(content?.hasAttribute('data-pagefind-body'), `${post}: search scope must be the article body`)
     check(!content?.querySelector('.related-posts, #post-date, #toc-container'), `${post}: display metadata entered the search body`)
-    check(!root?.querySelector('main')?.text.includes('읽는 데'), `${post}: reading time returned`)
+    // PostDate rendered the removed "읽는 데 N분" estimate here; article prose may use the same words.
+    const postDate = root?.querySelector('#post-date')
+    check(postDate, `${post}: missing post date`)
+    check(!postDate?.text.includes('읽는 데'), `${post}: reading time returned`)
     const slug = post.split('/')[1]
     const views = root?.querySelector('[data-page-views]')
     check(views?.getAttribute('data-path') === `/posts/${slug}/` && views.getAttribute('data-count') === 'true', `${post}: missing article view counter`)
