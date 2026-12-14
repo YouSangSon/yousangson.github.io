@@ -111,6 +111,7 @@ export const topics = [
       's3-list-lookahead-pagination',
       'calendar-absence-closed-or-unknown',
       'batch-fallback-map-bool-differential-test',
+      'index-name-lookup-nfc-absent',
     ],
   },
   {
