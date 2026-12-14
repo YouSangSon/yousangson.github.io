@@ -150,6 +150,7 @@ export const topics = [
       'pre-delete-check-semicolon',
       'python-pid1-lost-sigterm',
       'otel-noop-tracer-drops-traceparent',
+      'lockfile-patch-stale-contract-golden',
     ],
   },
 ]
