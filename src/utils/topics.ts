@@ -125,6 +125,7 @@ export const topics = [
       'concurrency-limit-after-authentication',
       'token-bucket-cleanup-when-full',
       'nested-array-text-quadratic-copy',
+      'erd-typing-worker-and-node-identity',
     ],
   },
   {
