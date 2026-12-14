@@ -127,6 +127,7 @@ export const topics = [
       'token-bucket-cleanup-when-full',
       'nested-array-text-quadratic-copy',
       'erd-typing-worker-and-node-identity',
+      'openapi-schema-check-real-responses',
     ],
   },
   {
