@@ -63,7 +63,8 @@ export default defineConfig({
       [remarkGfm, { singleTilde: false }],
       remarkDirective,
       remarkLiteralTextDirectives,
-      remarkMath,
+      // A lone $ in prices like $5 ... $10 must not open math; write math as $$...$$.
+      [remarkMath, { singleDollarTextMath: false }],
       remarkContainerDirectives,
       remarkLeafDirectives,
       remarkReadingTime,

@@ -34,7 +34,7 @@ export const themeConfig: ThemeConfig = {
     fontStyle: 'sans',
     dateFormat: 'YYYY-MM-DD',
     toc: true,
-    katex: false,
+    katex: true,
     reduceMotion: false,
   },
 
