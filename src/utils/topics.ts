@@ -49,6 +49,7 @@ export const topics = [
       'semisolates-try-effect-control',
       'coding-agent-harness-component-study',
       'ai-generated-language-processing-cost',
+      'deflated-sharpe-ratio-selection-bias',
     ],
   },
   {
