@@ -157,6 +157,7 @@ export const topics = [
       'lockfile-patch-stale-contract-golden',
       'shared-engine-label-cleanup-scope',
       'egress-rule-drift-reconcile-loop',
+      'wsl-outside-windows-sandbox',
     ],
   },
 ]
